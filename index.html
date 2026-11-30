@@ -1,8 +1,9 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport.jpg" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jaycel Ann Vicente | Personal Portfolio</title>
 
     <style>
@@ -131,6 +132,17 @@
             font-size: 18px;
         }
 
+        .contact a:not(.btn) {
+            color: #800000;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact a:not(.btn):hover {
+            text-decoration: underline;
+            color: #a52a2a;
+        }
+
         footer {
             background: #4d0000;
             color: white;
@@ -170,17 +182,16 @@
     <!-- Header -->
     <header>
 
-    <!-- PROFILE PICTURE -->
-    <img src="jaycel.jpg.jpg"
-         alt="Photo of Jaycel Ann Vicente"
-         class="profile-picture">
+        <!-- PROFILE PICTURE -->
+        <img src="jaycel.jpg.jpg"
+             alt="Photo of Jaycel Ann Vicente"
+             class="profile-picture">
 
-    <h1>Hi, I'm Jaycel Ann Vicente</h1>
-    <p>2nd Year Computer Science Student</p>
-    <p>Catanduanes State University</p>
+        <h1>Hi, I'm Jaycel Ann Vicente</h1>
+        <p>2nd Year Computer Science Student</p>
+        <p>Catanduanes State University</p>
 
-</header>
-
+    </header>
 
     <!-- Navigation -->
     <nav>
@@ -360,13 +371,26 @@
         <h2>Contact Me</h2>
 
         <div class="card contact">
-            <p>📧 Email: tillerbajaycel@gmail.com</p>
-            <p>📱 Phone: 09657425567</p>
+
+            <p>📧 Email:
+                <a href="mailto:tillerbajaycel@gmail.com">
+                    tillerbajaycel@gmail.com
+                </a>
+            </p>
+
+            <p>📱 Phone:
+                <a href="tel:09657425567">
+                    09657425567
+                </a>
+            </p>
+
             <p>📍 Location: Catanduanes, Philippines</p>
 
-            <a href="mailto:tillerbajaycel@gmail.com" class="btn">
+            <a href="mailto:tillerbajaycel@gmail.com"
+               class="btn">
                 Contact Me
             </a>
+
         </div>
     </section>
 
