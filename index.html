@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,31 +21,6 @@
             color: #333;
         }
 
-        /* NAVIGATION AT THE TOP */
-        nav {
-            background: #4d0000;
-            text-align: center;
-            padding: 15px;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: bold;
-            display: inline-block;
-            transition: 0.3s;
-        }
-
-        nav a:hover {
-            color: #ffcccc;
-            transform: translateY(-2px);
-        }
-
-        /* HEADER */
         header {
             background: linear-gradient(135deg, #800000, #a52a2a);
             color: white;
@@ -60,11 +36,6 @@
             border-radius: 50%;
             border: 5px solid white;
             margin-bottom: 20px;
-            transition: 0.4s;
-        }
-
-        .profile-picture:hover {
-            transform: scale(1.05);
         }
 
         header h1 {
@@ -76,7 +47,26 @@
             font-size: 20px;
         }
 
-        /* SECTIONS */
+        nav {
+            background: #4d0000;
+            text-align: center;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffcccc;
+        }
+
         section {
             max-width: 1000px;
             margin: auto;
@@ -95,7 +85,6 @@
             font-size: 18px;
         }
 
-        /* CARD LAYOUT */
         .info {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -110,12 +99,6 @@
             border-left: 5px solid #800000;
             box-shadow: 0 5px 15px rgba(0,0,0,0.1);
             text-align: center;
-            transition: 0.3s;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
         }
 
         .card h3 {
@@ -131,7 +114,6 @@
             margin: 8px 0;
         }
 
-        /* PROJECTS */
         .project {
             text-align: left;
         }
@@ -141,7 +123,6 @@
             margin-bottom: 10px;
         }
 
-        /* CONTACT */
         .contact {
             text-align: center;
         }
@@ -155,7 +136,6 @@
             color: #800000;
             text-decoration: none;
             font-weight: bold;
-            transition: 0.3s;
         }
 
         .contact a:not(.btn):hover {
@@ -163,7 +143,6 @@
             text-decoration: underline;
         }
 
-        /* FOOTER */
         footer {
             background: #4d0000;
             color: white;
@@ -171,7 +150,6 @@
             padding: 25px;
         }
 
-        /* BUTTONS */
         .btn {
             display: inline-block;
             background: #800000;
@@ -181,40 +159,20 @@
             text-decoration: none;
             margin: 10px 5px 0;
             font-weight: bold;
-            transition: 0.3s;
         }
 
         .btn:hover {
             background: #4d0000;
-            transform: scale(1.05);
         }
 
-        /* MOBILE RESPONSIVE */
         @media (max-width: 600px) {
             header h1 {
                 font-size: 30px;
             }
 
-            nav {
-                padding: 10px;
-            }
-
             nav a {
+                display: block;
                 margin: 8px;
-                font-size: 14px;
-            }
-
-            header {
-                padding: 50px 15px;
-            }
-
-            .profile-picture {
-                width: 130px;
-                height: 130px;
-            }
-
-            section h2 {
-                font-size: 28px;
             }
         }
     </style>
@@ -222,9 +180,259 @@
 
 <body>
 
-    <!-- NAVIGATION AT THE TOP -->
+    <!-- Header -->
+    <header>
+
+        <!-- PROFILE PICTURE -->
+        <img src="jaycel.jpg.jpg"
+             alt="Photo of Jaycel Ann Vicente"
+             class="profile-picture">
+
+        <h1>Hi, I'm Jaycel Ann Vicente</h1>
+        <p>2nd Year Computer Science Student</p>
+        <p>Catanduanes State University</p>
+
+    </header>
+
+    <!-- Navigation -->
     <nav>
         <a href="#about">About Me</a>
         <a href="#hobbies">Hobbies</a>
         <a href="#skills">Skills</a>
         <a href="#interests">Interests</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About Me -->
+    <section id="about">
+        <h2>About Me</h2>
+
+        <div class="about">
+            <p>
+                Hello! My name is <strong>Jaycel Ann Vicente</strong>.
+                I am 19 years old and currently a 2nd year college student
+                taking Bachelor of Science in Computer Science at
+                <strong>Catanduanes State University</strong>.
+            </p>
+
+            <br>
+
+            <p>
+                I am passionate about learning technology, programming,
+                and creating useful and creative digital projects.
+                I enjoy exploring new ideas and improving my skills
+                as I continue my journey in Computer Science.
+            </p>
+        </div>
+
+        <div class="info">
+
+            <div class="card">
+                <h3>Age</h3>
+                <p>19 Years Old</p>
+            </div>
+
+            <div class="card">
+                <h3>University</h3>
+                <p>Catanduanes State University</p>
+            </div>
+
+            <div class="card">
+                <h3>Year Level</h3>
+                <p>2nd Year College</p>
+            </div>
+
+            <div class="card">
+                <h3>Course</h3>
+                <p>Computer Science</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Hobbies -->
+    <section id="hobbies">
+        <h2>My Hobbies</h2>
+
+        <div class="info">
+
+            <div class="card">
+                <h3>🎵 Listening to Music</h3>
+                <p>I enjoy listening to music during my free time.</p>
+            </div>
+
+            <div class="card">
+                <h3>🎮 Gaming</h3>
+                <p>I like playing games for entertainment and relaxation.</p>
+            </div>
+
+            <div class="card">
+                <h3>📺 Watching Movies</h3>
+                <p>I enjoy watching movies and discovering interesting stories.</p>
+            </div>
+
+            <div class="card">
+                <h3>💻 Coding</h3>
+                <p>I enjoy practicing programming and learning new technologies.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="info">
+
+            <div class="card">
+                <h3>💻 Programming</h3>
+                <p>Basic programming and problem-solving</p>
+            </div>
+
+            <div class="card">
+                <h3>🌐 Web Development</h3>
+                <p>HTML, CSS, and basic JavaScript</p>
+            </div>
+
+            <div class="card">
+                <h3>🧠 Problem Solving</h3>
+                <p>Logical thinking and finding solutions to problems</p>
+            </div>
+
+            <div class="card">
+                <h3>🤝 Teamwork</h3>
+                <p>Working and communicating effectively with others</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Interests -->
+    <section id="interests">
+        <h2>My Interests</h2>
+
+        <div class="card">
+            <ul>
+                <li>💡 Technology and Innovation</li>
+                <li>💻 Programming and Software Development</li>
+                <li>🌐 Web Design</li>
+                <li>📱 New Technologies</li>
+                <li>🎨 Creative Digital Projects</li>
+                <li>📚 Learning New Things</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Fun Fact -->
+    <section>
+        <h2>Fun Fact About Me</h2>
+
+        <div class="card">
+            <h3>✨ Fun Fact!</h3>
+
+            <p>
+                I may be a Computer Science student, but I believe that
+                learning doesn't always have to happen inside the classroom.
+                I enjoy learning through personal projects, experimenting
+                with code, and discovering new things on my own.
+            </p>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="info">
+
+            <div class="card project">
+                <h3>Project 1: Personal Portfolio</h3>
+                <p>
+                    A personal website created using HTML and CSS
+                    to introduce myself, my skills, hobbies, and interests.
+                </p>
+            </div>
+
+            <div class="card project">
+                <h3>Project 2: Student Information System</h3>
+                <p>
+                    A simple concept for managing student information,
+                    including names, courses, and other student details.
+                </p>
+            </div>
+
+            <div class="card project">
+                <h3>Project 3: Simple Calculator</h3>
+                <p>
+                    A basic calculator project designed to perform
+                    common mathematical operations.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <div class="card contact">
+
+            <!-- EMAIL -->
+            <p>
+                📧 Email:
+                <a href="mailto:tillerbajaycel@gmail.com">
+                    tillerbajaycel@gmail.com
+                </a>
+            </p>
+
+            <!-- PHONE -->
+            <p>
+                📱 Phone:
+                <a href="tel:09657425567">
+                    09657425567
+                </a>
+            </p>
+
+            <!-- FACEBOOK -->
+            <p>
+                📘 Facebook:
+                <a href="https://www.facebook.com/ayeyotpogi"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Jaycel Ann Vicente
+                </a>
+            </p>
+
+            <!-- LOCATION -->
+            <p>
+                📍 Location: Catanduanes, Philippines
+            </p>
+
+            <!-- EMAIL BUTTON -->
+            <a href="mailto:tillerbajaycel@gmail.com"
+               class="btn">
+                Contact Me
+            </a>
+
+            <!-- FACEBOOK BUTTON -->
+            <a href="https://www.facebook.com/ayeyotpogi"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn">
+                Visit My Facebook
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Jaycel Ann Vicente. All Rights Reserved.</p>
+        <p>Made with ❤️ using HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
